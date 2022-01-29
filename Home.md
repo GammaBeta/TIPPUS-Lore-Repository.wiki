@@ -1,1 +1,1 @@
-A Wiki detailing how to edit this repo properly. Work in Progress.
+This wiki details how one would properly contribute to this repository by explaining the preferred formatting and organization of documents, alongside other things. This wiki is currently a Work in Progress.
